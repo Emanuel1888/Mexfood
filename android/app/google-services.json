@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "700014382400",
+    "project_id": "ecdelivery-9e544",
+    "storage_bucket": "ecdelivery-9e544.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700014382400:android:f74d981c5c5cd80876bea5",
+        "android_client_info": {
+          "package_name": "com.ecdelivery.mx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDePZBHUEqmEYrz1edriOPWLiTlNlW6aeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700014382400:android:9ce3358dd85079b676bea5",
+        "android_client_info": {
+          "package_name": "ectedelivery.boy.mx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDePZBHUEqmEYrz1edriOPWLiTlNlW6aeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
